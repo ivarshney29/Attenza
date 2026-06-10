@@ -1,0 +1,11 @@
+{
+  "name": "Remix: Attenza",
+  "description": "Enterprise-grade Smart Attendance Management System for NIET, featuring Anti-Fraud security, TOTP QR generation, Geofencing, and Predictive Attendance forecasting.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
